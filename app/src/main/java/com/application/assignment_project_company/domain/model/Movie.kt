@@ -1,0 +1,25 @@
+package com.application.assignment_project_company.domain.model
+
+/**
+ * @Author: Umer Dev
+ * @Created: 06/08/2025
+ * @File: Movie.kt
+ */
+data class Movie(
+    val adult: Boolean,
+    val backdrop_path: String,
+    val genre_ids: List<Int>,
+    val id: Int,
+    val original_language: String,
+    val original_title: String,
+    val overview: String,
+    val popularity: Double,
+    val poster_path: String,
+    val release_date: String,
+    val title: String,
+    val video: Boolean,
+    val vote_average: Double,
+    val vote_count: Int,
+
+    val category: String,
+)
